@@ -1,0 +1,21 @@
+meta {
+  name: Gets the details of the specified movement
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/ApprovedMovements(:id,:recordedBy)
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ~$select: 
+  ~$expand: 
+}
+
+params:path {
+  id: 
+  recordedBy: 
+}

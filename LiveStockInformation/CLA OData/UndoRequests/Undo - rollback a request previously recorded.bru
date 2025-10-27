@@ -1,0 +1,45 @@
+meta {
+  name: Undo / rollback a request previously recorded
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/UndoRequests
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "updatedDate": "",
+    "requestDate": "",
+    "requestStatus": "",
+    "userName": "",
+    "warnings": [
+      {
+        "message": "",
+        "code": "",
+        "target": ""
+      }
+    ],
+    "content": {
+      "id": 0,
+      "processingFlags": [
+        {
+          "processingFlagId": 0,
+          "name": ""
+        }
+      ],
+      "trackingId": "",
+      "undoRequestId": 0
+    },
+    "requestId": 0,
+    "errors": [
+      {}
+    ],
+    "undoSupported": false,
+    "isContentPurged": false,
+    "isFullUndone": false
+  }
+}

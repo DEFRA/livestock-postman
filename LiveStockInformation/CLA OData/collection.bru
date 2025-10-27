@@ -1,0 +1,32 @@
+meta {
+  name: CLA OData
+}
+
+auth {
+  mode: apikey
+}
+
+auth:apikey {
+  key: Ocp-Apim-Subscription-Key
+  value: {{apiKey}}
+  placement: header
+}
+script:pre-request {
+  const apiKey = bru.getProcessEnv("BRUNO_LI_API_KEY");
+  if (!apiKey) {
+    console.error("Environment variable BRUNO_API_KEY is not set");
+  }
+  bru.setEnvVar("apiKey", apiKey, { persist: false });
+}
+
+docs {
+  # TL;DR
+  This collection is managed by [Bruno](https://www.usebruno.com/downloads)
+  
+  ## Warning!!
+  Only add and commit changes to the repository that you are happy with sharing with the world! 
+  
+  Also make sure that NO Password, Keys, Secrets, etc are added to this collection. These must be sourced via enivronment variables into a bruno environment file.
+  
+  
+}

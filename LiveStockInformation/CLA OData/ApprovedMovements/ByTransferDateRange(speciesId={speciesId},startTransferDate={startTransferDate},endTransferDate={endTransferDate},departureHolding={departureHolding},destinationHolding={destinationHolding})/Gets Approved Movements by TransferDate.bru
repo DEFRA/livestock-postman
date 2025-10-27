@@ -1,0 +1,29 @@
+meta {
+  name: Gets Approved Movements by TransferDate
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/ApprovedMovements/ByTransferDateRange(speciesId=:speciesId,startTransferDate=:startTransferDate,endTransferDate=:endTransferDate,departureHolding=:departureHolding,destinationHolding=:destinationHolding)
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ~$select: 
+  ~$expand: 
+  ~$filter: 
+  ~$orderby: 
+  ~$top: 
+  ~$skip: 
+  ~$count: 
+}
+
+params:path {
+  speciesId: 
+  startTransferDate: 
+  endTransferDate: 
+  departureHolding: 
+  destinationHolding: 
+}

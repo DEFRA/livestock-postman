@@ -1,0 +1,73 @@
+meta {
+  name: Review the movement of animals
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/ReviewHoldingMovementRequests
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "updatedDate": "",
+    "requestDate": "",
+    "requestStatus": "",
+    "userName": "",
+    "warnings": [
+      {
+        "message": "",
+        "code": "",
+        "target": ""
+      }
+    ],
+    "content": {
+      "reviewMovement": {
+        "rejectedDevices": [
+          {
+            "freezebrand": "",
+            "rfid": "",
+            "tagNumber": ""
+          }
+        ],
+        "rejectedBatches": [
+          {
+            "idMark": "",
+            "batchMovementId": 0,
+            "batchNumber": "",
+            "stockType": "",
+            "animalTotal": 0
+          }
+        ],
+        "acceptedBatches": [
+          {}
+        ],
+        "isAccepted": false,
+        "requestId": 0,
+        "animalTotal": 0,
+        "arrivalDate": "",
+        "acceptedDevices": [
+          {}
+        ]
+      },
+      "id": 0,
+      "processingFlags": [
+        {
+          "processingFlagId": 0,
+          "name": ""
+        }
+      ],
+      "trackingId": "",
+      "holding": ""
+    },
+    "requestId": 0,
+    "errors": [
+      {}
+    ],
+    "undoSupported": false,
+    "isContentPurged": false,
+    "isFullUndone": false
+  }
+}

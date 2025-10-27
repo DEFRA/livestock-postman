@@ -1,0 +1,147 @@
+meta {
+  name: Register the movement of animals
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/TransferRequests
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "updatedDate": "",
+    "requestDate": "",
+    "requestStatus": "",
+    "userName": "",
+    "warnings": [
+      {
+        "message": "",
+        "code": "",
+        "target": ""
+      }
+    ],
+    "content": {
+      "id": 0,
+      "trackingId": "",
+      "sourceHolding": "",
+      "animalCount": 0,
+      "movementDocument": {
+        "departureDetail": {
+          "departureHoldingType": "",
+          "departureDateTime": "",
+          "departureKeeper": {
+            "county": "",
+            "address2": "",
+            "propertyName": "",
+            "address1": "",
+            "title": "",
+            "telephoneNumber": "",
+            "lastName": "",
+            "postCode": "",
+            "town": "",
+            "firstName": ""
+          },
+          "animalTotal": 0,
+          "loadingDateTime": "",
+          "departureOwner": {},
+          "expectedDurationOfJourney": {
+            "hours": 0,
+            "days": 0,
+            "minutes": 0
+          }
+        },
+        "fciDetail": {
+          "isAllAnimalsFciCompliant": false,
+          "nonCompliantReason": "",
+          "holdingRestrictions": "",
+          "withdrawalPeriodObservedText": "",
+          "metFCIWithdrawalPeriodCode": "",
+          "nonCompliantDevices": [
+            {
+              "freezebrand": "",
+              "rfid": "",
+              "tagNumber": ""
+            }
+          ]
+        },
+        "transportDetail": {
+          "transporterAuthNumber": "",
+          "transporterType": "",
+          "transportVehicleRegistrationNo": "",
+          "transporter": {},
+          "transportHaulierName": ""
+        },
+        "destinationDetail": {
+          "unloadingDateTime": "",
+          "arrivalDateTime": "",
+          "destinationKeeper": {},
+          "destinationHoldingType": "",
+          "hasKeeperChanged": false,
+          "totalAnimalsReceived": 0
+        },
+        "documentType": "",
+        "movementDocumentRef": ""
+      },
+      "deviceApplication": {
+        "dateOfApplication": "",
+        "endBirthPeriod": "",
+        "breed": "",
+        "beginBirthPeriod": ""
+      },
+      "transferDate": "",
+      "processingFlags": [
+        {
+          "processingFlagId": 0,
+          "name": ""
+        }
+      ],
+      "saleDate": "",
+      "movementGroups": [
+        {
+          "devicesWithDetail": [
+            {
+              "beginBirthPeriod": "",
+              "breed": "",
+              "device": {},
+              "gender": "",
+              "endBirthPeriod": "",
+              "mgtTag": {
+                "identifier": ""
+              }
+            }
+          ],
+          "devices": [
+            {}
+          ],
+          "batches": [
+            {
+              "idMark": "",
+              "stockType": "",
+              "batchNumber": "",
+              "animalTotal": 0
+            }
+          ],
+          "fromSubLocation": "",
+          "vendorHolding": "",
+          "toSubLocation": ""
+        }
+      ],
+      "species": "",
+      "destinationHolding": "",
+      "saleId": "",
+      "transportHaulierName": "",
+      "userHolding": "",
+      "transportVehicleRegistrationNo": ""
+    },
+    "requestId": 0,
+    "errors": [
+      {}
+    ],
+    "undoSupported": false,
+    "isContentPurged": false,
+    "isFullUndone": false
+  }
+}

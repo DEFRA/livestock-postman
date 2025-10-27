@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "CLA OData",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

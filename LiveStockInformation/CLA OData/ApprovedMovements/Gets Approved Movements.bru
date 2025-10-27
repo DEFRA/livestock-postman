@@ -1,0 +1,21 @@
+meta {
+  name: Gets Approved Movements
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/ApprovedMovements
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ~$select: 
+  ~$expand: 
+  ~$filter: 
+  ~$orderby: 
+  ~$top: 
+  ~$skip: 
+  ~$count: 
+}

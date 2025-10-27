@@ -1,0 +1,21 @@
+meta {
+  name: Gets movements that require review.
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/HoldingMovementForReviews/ReviewBySpecies(species=:species,holding=:holding)
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ~$select: 
+  ~$expand: 
+}
+
+params:path {
+  species: 
+  holding: 
+}

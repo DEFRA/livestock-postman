@@ -1,0 +1,20 @@
+meta {
+  name: Gets all requests to register the movement of animals
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/TransferRequests
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ~$select: 
+  ~$expand: 
+  ~$filter: 
+  ~$orderby: 
+  ~$top: 
+  ~$skip: 
+}

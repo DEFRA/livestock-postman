@@ -1,0 +1,15 @@
+meta {
+  name: Gets the count of requests.
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/CorrectTransferRequests/$count
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ~$filter: 
+}

@@ -1,0 +1,20 @@
+meta {
+  name: Gets all requests to correct an existing movement of animals
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/CorrectTransferRequests
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ~$select: 
+  ~$expand: 
+  ~$filter: 
+  ~$orderby: 
+  ~$top: 
+  ~$skip: 
+}

@@ -1,0 +1,20 @@
+meta {
+  name: Get a specific request to register the movement of animals
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/TransferRequests(:id)
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ~$select: 
+  ~$expand: 
+}
+
+params:path {
+  id: 
+}
